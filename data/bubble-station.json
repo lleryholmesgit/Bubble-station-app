@@ -1,0 +1,1623 @@
+{
+  "menu": {
+    "sugarLevels": [
+      {
+        "id": "full",
+        "label": {
+          "en": "100%",
+          "zh": "全糖"
+        }
+      },
+      {
+        "id": "half",
+        "label": {
+          "en": "50%",
+          "zh": "半糖"
+        }
+      }
+    ],
+    "iceLevels": [
+      {
+        "id": "cold",
+        "label": {
+          "en": "Cold",
+          "zh": "冷"
+        }
+      },
+      {
+        "id": "hot",
+        "label": {
+          "en": "Hot",
+          "zh": "热"
+        }
+      }
+    ],
+    "pickupTimes": [
+      {
+        "id": "11am",
+        "label": {
+          "en": "11:00 AM",
+          "zh": "上午11:00"
+        }
+      },
+      {
+        "id": "12pm",
+        "label": {
+          "en": "12:00 PM",
+          "zh": "中午12:00"
+        }
+      },
+      {
+        "id": "1pm",
+        "label": {
+          "en": "1:00 PM",
+          "zh": "下午1:00"
+        }
+      },
+      {
+        "id": "2pm",
+        "label": {
+          "en": "2:00 PM",
+          "zh": "下午2:00"
+        }
+      },
+      {
+        "id": "3pm",
+        "label": {
+          "en": "3:00 PM",
+          "zh": "下午3:00"
+        }
+      },
+      {
+        "id": "4pm",
+        "label": {
+          "en": "4:00 PM",
+          "zh": "下午4:00"
+        }
+      },
+      {
+        "id": "5pm",
+        "label": {
+          "en": "5:00 PM",
+          "zh": "下午5:00"
+        }
+      },
+      {
+        "id": "6pm",
+        "label": {
+          "en": "6:00 PM",
+          "zh": "下午6:00"
+        }
+      },
+      {
+        "id": "7pm",
+        "label": {
+          "en": "7:00 PM",
+          "zh": "下午7:00"
+        }
+      }
+    ],
+    "addons": [
+      {
+        "id": "boba",
+        "name": {
+          "en": "Bubble",
+          "zh": "珍珠"
+        },
+        "price": 0.75
+      },
+      {
+        "id": "jelly",
+        "name": {
+          "en": "Jelly",
+          "zh": "果冻"
+        },
+        "price": 0.75
+      },
+      {
+        "id": "popping-boba",
+        "name": {
+          "en": "Popping Boba",
+          "zh": "爆爆珠"
+        },
+        "price": 0.75
+      }
+    ],
+    "categories": [
+      {
+        "id": "bubble-tea",
+        "name": {
+          "en": "Bubble Tea",
+          "zh": "珍珠奶茶"
+        },
+        "items": [
+          {
+            "id": "original",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Original",
+              "zh": "原味"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true,
+            "description": {
+              "en": "Hot Seller",
+              "zh": "热卖"
+            }
+          },
+          {
+            "id": "mango-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Mango",
+              "zh": "芒果"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true,
+            "description": {
+              "en": "Hot Seller",
+              "zh": "热卖"
+            }
+          },
+          {
+            "id": "honeydew-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Honeydew",
+              "zh": "哈密瓜"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true,
+            "description": {
+              "en": "Hot Seller",
+              "zh": "热卖"
+            }
+          },
+          {
+            "id": "matcha-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Matcha",
+              "zh": "抹茶"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true,
+            "description": {
+              "en": "Hot Seller",
+              "zh": "热卖"
+            }
+          },
+          {
+            "id": "lychee-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Lychee",
+              "zh": "荔枝"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true,
+            "description": {
+              "en": "Hot Seller",
+              "zh": "热卖"
+            }
+          },
+          {
+            "id": "cappuccino",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Cappuccino",
+              "zh": "卡布奇诺"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "strawberry-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Strawberry",
+              "zh": "草莓"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "taro-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Taro",
+              "zh": "芋头"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "almond-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Almond",
+              "zh": "杏仁"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "coconut-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Coconut",
+              "zh": "椰子"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "mocha-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Mocha",
+              "zh": "摩卡"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "papaya-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Papaya",
+              "zh": "木瓜"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "vanilla-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Vanilla",
+              "zh": "香草"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "thai-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Thai Tea",
+              "zh": "泰式茶"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "chai-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Chai Tea",
+              "zh": "印度香料茶"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "red-bean-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Red Bean",
+              "zh": "红豆"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "jasmine-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Jasmine",
+              "zh": "茉莉"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "watermelon-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Watermelon",
+              "zh": "西瓜"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "banana-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Banana",
+              "zh": "香蕉"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "avocado-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Avocado",
+              "zh": "牛油果"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "blueberry-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Blueberry",
+              "zh": "蓝莓"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "pineapple-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Pineapple",
+              "zh": "菠萝"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "lavender-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Lavender",
+              "zh": "薰衣草"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "sesame-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Sesame",
+              "zh": "芝麻"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "ginger-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Ginger",
+              "zh": "姜"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "lemon-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Lemon",
+              "zh": "柠檬"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "cherry-milk-tea",
+            "categoryId": "bubble-tea",
+            "name": {
+              "en": "Cherry",
+              "zh": "樱桃"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          }
+        ]
+      },
+      {
+        "id": "slushy",
+        "name": {
+          "en": "Slushy",
+          "zh": "冰沙"
+        },
+        "items": [
+          {
+            "id": "strawberry-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Strawberry",
+              "zh": "草莓"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "mango-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Mango",
+              "zh": "芒果"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "honeydew-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Honeydew",
+              "zh": "哈密瓜"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "green-apple-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Green Apple",
+              "zh": "青苹果"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "chocolate-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Chocolate",
+              "zh": "巧克力"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "lychee-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Lychee",
+              "zh": "荔枝"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "taro-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Taro",
+              "zh": "芋头"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "lemonade-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Lemonade",
+              "zh": "柠檬"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "passion-fruit-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Passion Fruit",
+              "zh": "百香果"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "banana-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Banana",
+              "zh": "香蕉"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "cherry-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Cherry",
+              "zh": "樱桃"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "almond-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Almond",
+              "zh": "杏仁"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "pineapple-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Pineapple",
+              "zh": "菠萝"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "coconut-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Coconut",
+              "zh": "椰子"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          },
+          {
+            "id": "vanilla-slushy",
+            "categoryId": "slushy",
+            "name": {
+              "en": "Vanilla",
+              "zh": "香草"
+            },
+            "sizes": [
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "zh": "中杯"
+                },
+                "price": 4.75
+              },
+              {
+                "id": "large",
+                "label": {
+                  "en": "Large",
+                  "zh": "大杯"
+                },
+                "price": 5.5
+              }
+            ],
+            "configurable": true
+          }
+        ]
+      },
+      {
+        "id": "popular-snacks",
+        "name": {
+          "en": "Popular Snacks",
+          "zh": "人气小吃"
+        },
+        "items": [
+          {
+            "id": "pork-rougamo",
+            "categoryId": "popular-snacks",
+            "name": {
+              "en": "Pork Rougamo",
+              "zh": "猪肉夹馍"
+            },
+            "sizes": [
+              {
+                "id": "item",
+                "label": {
+                  "en": "Item",
+                  "zh": "单点"
+                },
+                "price": 6
+              }
+            ],
+            "configurable": false
+          },
+          {
+            "id": "beef-rougamo",
+            "categoryId": "popular-snacks",
+            "name": {
+              "en": "Beef Rougamo",
+              "zh": "牛肉夹馍"
+            },
+            "sizes": [
+              {
+                "id": "item",
+                "label": {
+                  "en": "Item",
+                  "zh": "单点"
+                },
+                "price": 7
+              }
+            ],
+            "configurable": false
+          },
+          {
+            "id": "pot-stickers",
+            "categoryId": "popular-snacks",
+            "name": {
+              "en": "Pot Stickers",
+              "zh": "煎饺"
+            },
+            "sizes": [
+              {
+                "id": "item",
+                "label": {
+                  "en": "Item",
+                  "zh": "单点"
+                },
+                "price": 15
+              }
+            ],
+            "configurable": false
+          }
+        ]
+      }
+    ]
+  },
+  "orders": [
+    {
+      "id": "3",
+      "customerName": "e",
+      "phone": "12345678",
+      "pickupTime": {
+        "id": "12pm",
+        "label": {
+          "en": "12:00 PM",
+          "zh": "中午12:00"
+        }
+      },
+      "note": "",
+      "status": "completed",
+      "subtotal": 15,
+      "tax": 1.05,
+      "total": 16.05,
+      "createdAt": "2026-03-09T17:58:48.141Z",
+      "items": [
+        {
+          "id": "ad141641-5751-462c-a953-4a7a61ee19f0",
+          "menuItemId": "pot-stickers",
+          "name": {
+            "en": "Pot Stickers",
+            "zh": "煎饺"
+          },
+          "size": {
+            "id": "item",
+            "label": {
+              "en": "Item",
+              "zh": "单点"
+            },
+            "price": 15
+          },
+          "addons": [],
+          "sugarLevel": {
+            "id": "full",
+            "label": {
+              "en": "100%",
+              "zh": "全糖"
+            }
+          },
+          "iceLevel": {
+            "id": "cold",
+            "label": {
+              "en": "Cold",
+              "zh": "冷"
+            }
+          },
+          "notes": "",
+          "quantity": 1,
+          "unitPrice": 15,
+          "totalPrice": 15
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "customerName": "e",
+      "phone": "12345678",
+      "pickupTime": {
+        "id": "11am",
+        "label": {
+          "en": "11:00 AM",
+          "zh": "上午11:00"
+        }
+      },
+      "note": "",
+      "status": "new",
+      "subtotal": 12.5,
+      "tax": 0.77,
+      "total": 11.77,
+      "createdAt": "2026-03-09T17:44:37.791Z",
+      "items": [
+        {
+          "id": "e7117d75-eeaf-4c20-8b7c-9c9b4012d231",
+          "menuItemId": "mango-milk-tea",
+          "name": {
+            "en": "Mango",
+            "zh": "芒果"
+          },
+          "size": {
+            "id": "medium",
+            "label": {
+              "en": "Medium",
+              "zh": "中杯"
+            },
+            "price": 4.75
+          },
+          "addons": [
+            {
+              "id": "boba",
+              "name": {
+                "en": "Bubble",
+                "zh": "珍珠"
+              },
+              "price": 0.75
+            }
+          ],
+          "sugarLevel": {
+            "id": "full",
+            "label": {
+              "en": "100%",
+              "zh": "全糖"
+            }
+          },
+          "iceLevel": {
+            "id": "cold",
+            "label": {
+              "en": "Cold",
+              "zh": "冷"
+            }
+          },
+          "notes": "",
+          "quantity": 1,
+          "unitPrice": 5.5,
+          "totalPrice": 5.5
+        },
+        {
+          "id": "5289f1dd-d533-48b7-a1df-ec3d7d6390b7",
+          "menuItemId": "beef-rougamo",
+          "name": {
+            "en": "Beef Rougamo",
+            "zh": "牛肉夹馍"
+          },
+          "size": {
+            "id": "item",
+            "label": {
+              "en": "Item",
+              "zh": "单点"
+            },
+            "price": 7
+          },
+          "addons": [],
+          "sugarLevel": {
+            "id": "full",
+            "label": {
+              "en": "100%",
+              "zh": "全糖"
+            }
+          },
+          "iceLevel": {
+            "id": "cold",
+            "label": {
+              "en": "Cold",
+              "zh": "冷"
+            }
+          },
+          "notes": "",
+          "quantity": 1,
+          "unitPrice": 7,
+          "totalPrice": 7
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "customerName": "wendt",
+      "phone": "3-202949t09rt0",
+      "pickupTime": {
+        "id": "3pm",
+        "label": {
+          "en": "3:00 PM",
+          "zh": "下午3:00"
+        }
+      },
+      "note": "",
+      "status": "new",
+      "subtotal": 20.5,
+      "tax": 1.44,
+      "total": 21.94,
+      "createdAt": "2026-03-09T00:58:34.511Z",
+      "items": [
+        {
+          "id": "6a2454ca-c57f-40b3-9a7d-b4c0572d3b14",
+          "menuItemId": "mango-milk-tea",
+          "name": {
+            "en": "Mango",
+            "zh": "芒果"
+          },
+          "size": {
+            "id": "medium",
+            "label": {
+              "en": "Medium",
+              "zh": "中杯"
+            },
+            "price": 4.75
+          },
+          "addons": [
+            {
+              "id": "boba",
+              "name": {
+                "en": "Bubble",
+                "zh": "珍珠"
+              },
+              "price": 0.75
+            }
+          ],
+          "sugarLevel": {
+            "id": "full",
+            "label": {
+              "en": "100%",
+              "zh": "全糖"
+            }
+          },
+          "iceLevel": {
+            "id": "cold",
+            "label": {
+              "en": "Cold",
+              "zh": "冷"
+            }
+          },
+          "notes": "",
+          "quantity": 1,
+          "unitPrice": 5.5,
+          "totalPrice": 5.5
+        },
+        {
+          "id": "b26828c5-77dd-4915-b56c-44b4a1c9dd00",
+          "menuItemId": "pot-stickers",
+          "name": {
+            "en": "Pot Stickers",
+            "zh": "煎饺"
+          },
+          "size": {
+            "id": "item",
+            "label": {
+              "en": "Item",
+              "zh": "单点"
+            },
+            "price": 15
+          },
+          "addons": [],
+          "sugarLevel": {
+            "id": "full",
+            "label": {
+              "en": "100%",
+              "zh": "全糖"
+            }
+          },
+          "iceLevel": {
+            "id": "cold",
+            "label": {
+              "en": "Cold",
+              "zh": "冷"
+            }
+          },
+          "notes": "",
+          "quantity": 1,
+          "unitPrice": 15,
+          "totalPrice": 15
+        }
+      ]
+    }
+  ],
+  "nextOrderId": 4
+}
